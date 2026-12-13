@@ -52,7 +52,3 @@
 ![Sequence: API Objects](diagrams/images_diagrams/seq_02_api_objects.png)
 
 *Исходный код этой диаграммы: [seq-02.puml](diagrams/plantuml/seq-02.puml)*
-
-## Диаграмма "сущность-связь" (ER-диаграмма)
-
-###
