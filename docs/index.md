@@ -4,4 +4,4 @@ My Portfolio site:
 - REST API documentation 
 - Diagrams
 
-This is version 1.
+This is site version 2.
