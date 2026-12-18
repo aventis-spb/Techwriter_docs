@@ -26,7 +26,9 @@
       - Диаграммы: diagrams.md
       - ER-диаграммы: er_diagrams_my.md
       - ER-диаграмма (краткий вариант): er_diagrams_my_short.md
-      - ER-диаграммы (нотация): er_diagrams_notation.md 
+      - ER-диаграммы (нотация): er_diagrams_notation.md
+  - User guide: 
+      - Guide: DIA-guide_test.md
  copyright: "(c) AVENTIS 2026"  
  theme:  # Тема сайта, информация о ее параметрах
    name: material  # Название темы
@@ -74,6 +76,7 @@
   - search
  markdown_extensions:
   - admonition
+  - pymdownx.blocks.caption
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
