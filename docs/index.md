@@ -1,5 +1,7 @@
 My Portfolio site:
 
 - Projects
-- REST API descriptions 
+- REST API documentation 
 - Diagrams
+
+This is site version 2.
